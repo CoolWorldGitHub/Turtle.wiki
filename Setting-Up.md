@@ -4,6 +4,8 @@
 
 ### Background Color
 
+Set the background color.
+
 **Syntax**
 ```python
 turtle.bgcolor('color')
@@ -15,6 +17,8 @@ turtle.bgcolor('white')
 ```
 
 ### Color
+
+Set the pen color.
 
 **Syntax**
 ```python
@@ -30,6 +34,8 @@ turtle.color('black')
 
 ### Width
 
+Set the width of the pen.
+
 **Syntax**
 ```python
 turtle.width(width in pixel)
@@ -38,4 +44,19 @@ turtle.width(width in pixel)
 **Example**
 ```python
 turtle.width(10)
+```
+
+## Go to
+
+Go to coordinates.
+
+⚠️ **Important:** If you want to teleport to the coordinates without drawing a line, you must use the - [Weltverwaltung](#weltverwaltung) command! 
+
+**Syntax**
+```python
+turtle.goto(x,y)
+```
+**Example**
+```python
+turtle.goto(-250,250)
 ```
