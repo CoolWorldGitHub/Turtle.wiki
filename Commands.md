@@ -33,14 +33,3 @@ turtle.forward(pixel)
 ```python
 turtle.forward(100)
 ```
-
-### Lift/Place pen
-## Lift
-```python
-turtle.up()
-```
-
-## Place
-```python
-turtle.down()
-```
