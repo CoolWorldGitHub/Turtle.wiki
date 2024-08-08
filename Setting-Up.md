@@ -50,7 +50,7 @@ turtle.width(10)
 
 Go to coordinates.
 
-⚠️ **Important:** If you want to teleport to the coordinates without drawing a line, you must use the - [Weltverwaltung](#weltverwaltung) command! 
+⚠️ **Important:** If you want to teleport to the coordinates without drawing a line, you must use the [Lift/Place pen](#liftplace-pen) command! 
 
 **Syntax**
 ```python
@@ -59,4 +59,15 @@ turtle.goto(x,y)
 **Example**
 ```python
 turtle.goto(-250,250)
+```
+
+### Lift/Place pen
+## Lift
+```python
+turtle.up()
+```
+
+## Place
+```python
+turtle.down()
 ```
