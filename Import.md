@@ -1,8 +1,7 @@
 # Python Turtle
 ## Instruction
-First you have to import the turtle, otherwise the code will not work.
+First, you need to import the `turtle` module; otherwise, the code will not work.
 
 ## Import
 ```python
-import turle
-```
+import turtle
