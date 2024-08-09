@@ -1,5 +1,5 @@
 # Python Turtle
-## Instruktion
+## Instruction
 First you have to import the turtle, otherwise the code will not work.
 
 ## Import
